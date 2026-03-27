@@ -1,0 +1,13 @@
+SELECT 
+    et.type_name, 
+    sp.species_name, 
+    ROUND(AVG(e.score), 1) AS average_score
+FROM experiment e
+
+JOIN subject s ON e.subject_id = s.subject_id
+JOIN experiment_type et ON e.experiment_type_id = et.experiment_type_id
+JOIN species sp ON s.species_id = sp.species_id
+
+GROUP BY et.type_name, sp.species_name
+HAVING ROUND(AVG(e.score), 1) > 5
+ORDER BY average_score DESC;
