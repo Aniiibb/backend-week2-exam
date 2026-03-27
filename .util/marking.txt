@@ -4,9 +4,9 @@ rootdir: /home/runner/work/Assessment-Backend-Week-2/Assessment-Backend-Week-2/m
 collected 73 items
 
 test_queries.py ................................                         [ 43%]
-test_routes.py ..................FFFF......FFF..........                 [100%]
+test_routes.py ..................FF.....................                 [100%]
 
-======================== 7 failed, 66 passed in 10.96s =========================
+======================== 2 failed, 71 passed in 10.61s =========================
 ************* Module api
 marine_experiments/api.py:3:0: W0611: Unused datetime imported from datetime (unused-import)
 marine_experiments/api.py:6:0: W0611: Unused sql imported from psycopg2 (unused-import)
