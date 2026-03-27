@@ -82,7 +82,7 @@ def get_experiments():
     if conditions:
         query += " WHERE " + " AND ".join(conditions)
 
-    query += "ORDER BY e.experiment_date DESC"
+    query += " ORDER BY e.experiment_date DESC"
     cursor.execute(query, values)
 
     experiments = cursor.fetchall()
