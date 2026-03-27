@@ -55,7 +55,7 @@ def get_experiments():
         sp.species_name AS species,
         TO_CHAR(e.experiment_date, 'YYYY-MM-DD') as experiment_date,
         et.type_name AS experiment_type,
-        CONCAT(TO_CHAR(ROUND((e.score / et.max_score) * 100, 2), 'FM999999990.00'), '%') AS score
+        TO_CHAR(ROUND((e.score / et.max_score) * 100, 2), 'FM999999990.00') AS score
     
     FROM experiment e
 
@@ -67,22 +67,6 @@ def get_experiments():
     ON s.species_id = sp.species_id
     """
 
-    # query = """
-    # SELECT
-    #     e.experiment_id,
-    #     e.subject_id,
-    #     sp.species_name AS species,
-
-    # TO_CHAR(e.experiment_date, 'YYYY-MM-DD') as experiment_date
-    # FROM experiment e
-
-    # JOIN experiment_type et
-    # ON e.experiment_type_id = et.experiment_type_id
-    # JOIN species sp
-    # ON e.species_id = sp.species_id
-    # JOIN subject s
-    # ON e.subject_id = s.subject_id
-    # """
 
     values = []
     conditions = []
@@ -98,6 +82,7 @@ def get_experiments():
     if conditions:
         query += " WHERE " + " AND ".join(conditions)
 
+    query += "ORDER BY e.experiment_date DESC"
     cursor.execute(query, values)
 
     experiments = cursor.fetchall()
@@ -120,7 +105,7 @@ def delete_experiment(experiment_id):
 
     experiment = cursor.fetchone()
 
-    if not experiment:
+    if experiment is None:
         return {"error": f"Unable to locate experiment with ID {experiment_id}."}, 404
 
     cursor.execute("""
