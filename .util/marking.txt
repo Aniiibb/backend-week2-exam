@@ -6,10 +6,10 @@ collected 73 items
 test_queries.py ................................                         [ 43%]
 test_routes.py ..................FF.....................                 [100%]
 
-======================== 2 failed, 71 passed in 10.61s =========================
+======================== 2 failed, 71 passed in 10.87s =========================
 ************* Module api
 marine_experiments/api.py:3:0: W0611: Unused datetime imported from datetime (unused-import)
-marine_experiments/api.py:6:0: W0611: Unused sql imported from psycopg2 (unused-import)
+marine_experiments/api.py:5:0: W0611: Unused sql imported from psycopg2 (unused-import)
 ************* Module database_functions
 marine_experiments/database_functions.py:16:0: C0304: Final newline missing (missing-final-newline)
 
