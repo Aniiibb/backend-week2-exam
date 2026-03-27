@@ -4,9 +4,9 @@ rootdir: /home/runner/work/Assessment-Backend-Week-2/Assessment-Backend-Week-2/m
 collected 73 items
 
 test_queries.py ................................                         [ 43%]
-test_routes.py F.FFFFFFF.........FFFFFFFFFFFFF..........                 [100%]
+test_routes.py ..................FFFF......FFF..........                 [100%]
 
-======================== 21 failed, 52 passed in 12.39s ========================
+======================== 7 failed, 66 passed in 10.96s =========================
 ************* Module api
 marine_experiments/api.py:3:0: W0611: Unused datetime imported from datetime (unused-import)
 marine_experiments/api.py:6:0: W0611: Unused sql imported from psycopg2 (unused-import)
@@ -14,5 +14,5 @@ marine_experiments/api.py:6:0: W0611: Unused sql imported from psycopg2 (unused-
 marine_experiments/database_functions.py:16:0: C0304: Final newline missing (missing-final-newline)
 
 ------------------------------------------------------------------
-Your code has been rated at 9.42/10 (previous run: 9.42/10, +0.00)
+Your code has been rated at 9.43/10 (previous run: 9.43/10, +0.00)
 
