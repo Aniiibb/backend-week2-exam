@@ -1,12 +1,12 @@
 ============================= test session starts ==============================
-platform linux -- Python 3.14.3, pytest-9.0.2, pluggy-1.6.0
-rootdir: /home/runner/work/Assessment-Backend-Week-2/Assessment-Backend-Week-2/marine_experiments
+platform linux -- Python 3.14.4, pytest-9.0.3, pluggy-1.6.0
+rootdir: /home/runner/work/backend-week2-exam/backend-week2-exam/marine_experiments
 collected 73 items
 
 test_queries.py ................................                         [ 43%]
 test_routes.py ..................FF.....................                 [100%]
 
-======================== 2 failed, 71 passed in 10.87s =========================
+======================== 2 failed, 71 passed in 10.20s =========================
 ************* Module api
 marine_experiments/api.py:3:0: W0611: Unused datetime imported from datetime (unused-import)
 marine_experiments/api.py:5:0: W0611: Unused sql imported from psycopg2 (unused-import)
